@@ -14,3 +14,4 @@ export default async function Home({ params }) {
     </div>
   );
 }
+
